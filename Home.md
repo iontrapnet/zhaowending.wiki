@@ -1,4 +1,4 @@
-#Welcome to the zhaowending wiki!
+# Welcome to the zhaowending wiki!
 # 电路控制模块
 ## 电路板设计
 给4*8 个switch 走线用的电路板设计，八层电路板集成了switch的电路，然后可以连接到fpga上实现电学控制，
